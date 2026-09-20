@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercicio 1</title>
+</head>
+<body>
+    <fieldset>
+        <legend>Dados Pessoais</legend>
+        <form action="registerform" method="post">
+            <label for="name">Nome</label>
+            <input type="text" id="name" name="nome">
+            <br>
+
+            <label for="email" >Email</label>
+            <input type="email" id="email" name="email" placeholder="seunome@gmail.com" required minlength="3">
+            <br>
+
+            <label for="senha">Senha</label>
+            <input type="password" id="senha" name="senha" required>
+            <br>
+
+            <label for="data.d.nascimento">Data de Nascimento</label>
+            <input type="date" name="" id="data.nascimento" name="data.d.nascimento">
+            <br>
+    </fieldset>
+
+    <fieldset>
+        <legend>Escolhas do Turno e Cursos</legend>
+        <p><b>Escolha seu Turno:</b></p>
+        <label for="manha">Manhã</label>
+        <input type="radio" id="manha" value="manhã" name="turno">
+        <br>
+
+        <label for="tarde">Tarde</label>
+        <input type="radio" id="tarde" value="tarde" name="turno">
+        <br>
+
+        <p><b>Escolha seus cursos de Interesse:</b></p>
+        <label for="meca">Mecatrônica</label>
+        <input type="checkbox" name="curso" id="meca" value="Mecatrônica">
+        <br>
+
+        <label for="enfermagem">Enfermagem</label>
+        <input type="checkbox" name="curso" id="enfermagem" value="Enfermagem">
+        <br>
+
+        <label for="marketing">Marketing</label>
+        <input type="checkbox" name="curso" id="marketing" value="marketing">
+        <br>
+    </fieldset>
+
+        <select name="semestre" id="semestre">
+            <optgroup label="início">
+                <option value="1semestre">1º Semestre</option>
+                <option value="2semestre">2º Semestre</option>
+                <option value="3semestre">3º Semestre</option>
+                <option value="4semestre">4º Semestre</option>
+            </optgroup>
+
+            <optgroup label="Final">
+                <option value="5semestre">5º Semestre</option>
+                <option value="6semestre">6º Semestre</option>
+                <option value="7semestre">7ºSemestre</option>
+                <option value="8semestre">8º Semestre</option>
+            </optgroup>
+        </select>
+        <br>
+
+        <textarea name="mensagem" id="mensagem" rows="6" cols="42">
+    
+        </textarea>
+
+        <input type="submit" name="cadastrar" id="cadastrar">
+
+    </form>
+
+    
+</body>
+</html>
